@@ -1,0 +1,97 @@
+CONTRAT DE LICENCE UTILISATEUR FINAL
+Assistant Certificat RDS
+Version 1 du contrat — 9 décembre 2026
+
+En installant, en copiant ou en utilisant le logiciel, vous acceptez les conditions ci-dessous. Si vous ne les acceptez pas, n'utilisez pas le logiciel et supprimez-en toutes les copies.
+
+
+1. PARTIES ET OBJET
+
+Le présent contrat est conclu entre :
+- SCOPI, SCOP SARL au capital de 6 000 euros, immatriculée au RCS de Meaux sous le numéro 819 551 946, dont le siège est situé 18 avenue de Soissons, 77290 Mitry-Mory, France (ci-après « l'Éditeur ») ;
+- toute personne physique ou morale qui utilise le logiciel (ci-après « l'Utilisateur »).
+
+Il définit les conditions dans lesquelles l'Utilisateur peut utiliser le logiciel « Assistant Certificat RDS », dans toutes ses versions mises à disposition gratuitement par l'Éditeur, y compris sa documentation et ses mises à jour gratuites (ci-après « le Logiciel »).
+
+
+2. LICENCE GRATUITE
+
+L'Éditeur accorde à l'Utilisateur, à titre gratuit, un droit d'utilisation du Logiciel non exclusif, non cessible et pour le monde entier, pour la durée de protection des droits d'auteur.
+
+L'Utilisateur peut :
+- utiliser le Logiciel sur un nombre illimité de serveurs et de postes ;
+- l'utiliser à des fins professionnelles, y compris pour administrer les serveurs de ses propres clients dans le cadre d'une prestation de services ;
+- en faire les copies nécessaires à cette utilisation et à sa sauvegarde.
+
+
+3. CE QUI EST INTERDIT
+
+Sauf autorisation écrite et préalable de l'Éditeur, l'Utilisateur s'interdit :
+- de vendre, louer, prêter ou céder le Logiciel, ou de le fournir contre rémunération, seul ou intégré à un autre produit ;
+- de le redistribuer, notamment de le mettre en téléchargement sur un site, un dépôt ou un support autre que ceux de l'Éditeur ;
+- de le modifier, de le traduire, d'en créer des œuvres dérivées ;
+- de le décompiler, de le désassembler ou d'en reconstituer le code source, sauf dans les cas et limites prévus par l'article L. 122-6-1 du Code de la propriété intellectuelle ;
+- de supprimer ou de modifier les mentions de propriété, de licence ou de signature numérique qu'il contient.
+
+L'autorisation de redistribuer le Logiciel s'obtient sur simple demande écrite adressée à contact@scopi.fr.
+
+
+4. PROPRIÉTÉ INTELLECTUELLE
+
+Le Logiciel est un logiciel propriétaire. L'Éditeur en est et en demeure le seul titulaire de l'ensemble des droits de propriété intellectuelle, y compris de son code source, qui n'est pas communiqué. Le présent contrat ne transfère à l'Utilisateur aucun droit de propriété : il ne lui accorde que le droit d'utilisation décrit à l'article 2.
+
+Le nom SCOPI, son logo et l'icône du Logiciel appartiennent à l'Éditeur. Microsoft, Windows, Windows Server et Remote Desktop Services sont des marques du groupe Microsoft ; le Logiciel fonctionne avec ces produits mais n'est ni édité ni approuvé par Microsoft.
+
+
+5. GRATUITÉ ET ÉVOLUTION DU LOGICIEL
+
+La version du Logiciel que l'Utilisateur a obtenue gratuitement reste utilisable gratuitement, selon le présent contrat, sans limite de durée.
+
+L'Éditeur reste libre de faire évoluer le Logiciel, d'en arrêter la diffusion, ou de proposer de nouvelles versions ou fonctions à d'autres conditions, notamment payantes. Ces nouvelles conditions ne s'appliquent qu'aux versions concernées, et seulement si l'Utilisateur choisit de les utiliser.
+
+L'Éditeur n'est tenu à aucune obligation de maintenance, de mise à jour ou d'assistance. Toute assistance fait l'objet d'un accord distinct.
+
+
+6. DONNÉES
+
+Le Logiciel fonctionne entièrement sur le serveur où il est lancé. Il ne transmet aucune donnée à l'Éditeur ni à un tiers.
+
+Les fichiers qu'il crée (clé privée, demande de certificat, fichier PFX, journaux d'intervention, paramètres) restent sur les ordinateurs de l'Utilisateur, sous sa seule responsabilité. Il appartient à l'Utilisateur de protéger les clés privées, les fichiers PFX et leurs mots de passe.
+
+
+7. ABSENCE DE GARANTIE
+
+Le Logiciel modifie la configuration de serveurs : magasin de certificats, rôles Remote Desktop Services, écouteur RDP, client web, liaisons HTTPS du serveur web IIS, et redémarre le service Passerelle des services Bureau à distance, ce qui interrompt les sessions qui passent par elle.
+
+Le Logiciel est fourni gratuitement et « en l'état ». Dans toute la mesure permise par la loi, l'Éditeur ne garantit pas qu'il est exempt d'erreurs, qu'il fonctionnera sans interruption, ni qu'il convient à un usage ou à une configuration particuliers.
+
+Avant toute utilisation sur un serveur en production, l'Utilisateur s'engage :
+- à vérifier que le Logiciel est adapté à son déploiement, notamment s'il ne s'agit pas d'un déploiement sur un serveur unique ;
+- à disposer d'une sauvegarde récente du serveur et des certificats en place ;
+- à choisir un moment où une interruption des connexions est acceptable.
+
+L'Utilisateur reste seul responsable de l'utilisation qu'il fait du Logiciel et des résultats obtenus.
+
+
+8. LIMITATION DE RESPONSABILITÉ
+
+Dans toute la mesure permise par la loi, l'Éditeur ne pourra être tenu responsable d'aucun dommage, direct ou indirect, résultant de l'utilisation ou de l'impossibilité d'utiliser le Logiciel, notamment une interruption de service, une perte de données, une perte d'exploitation ou une atteinte à l'image.
+
+Cette limitation ne s'applique pas en cas de faute lourde ou intentionnelle de l'Éditeur, ni aux dommages corporels, ni dans les cas où la loi interdit de limiter la responsabilité.
+
+
+9. DURÉE ET RÉSILIATION
+
+Le présent contrat prend effet à la première utilisation du Logiciel et reste en vigueur tant que l'Utilisateur l'utilise.
+
+Il est résilié de plein droit, sans formalité, si l'Utilisateur ne respecte pas l'une de ses conditions. L'Utilisateur doit alors cesser d'utiliser le Logiciel et en supprimer toutes les copies.
+
+
+10. DROIT APPLICABLE ET LITIGES
+
+Le présent contrat est soumis au droit français.
+
+En cas de difficulté, les parties recherchent d'abord une solution amiable. À défaut, et sous réserve des règles impératives applicables, notamment à l'égard des consommateurs, tout litige relève de la compétence des tribunaux du ressort de la cour d'appel de Paris.
+
+
+Contact : SCOPI — contact@scopi.fr — 01 79 73 74 40
