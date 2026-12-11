@@ -2,7 +2,9 @@
 
 Renouvelez le certificat wildcard de votre serveur **Bureau à distance (Remote Desktop Services)** en dix étapes guidées, **client web HTML5 compris**, sans OpenSSL ni ligne de commande.
 
-Logiciel gratuit édité par **[SCOPI](mailto:contact@scopi.fr)**, coopérative informatique pour les écoles et les PME (Mitry-Mory). Ce dépôt ne contient que les versions à télécharger.
+Logiciel gratuit édité par **[SCOPI](https://scopi.fr)**, coopérative informatique pour les écoles et les PME (Mitry-Mory). Ce dépôt ne contient que les versions à télécharger.
+
+Présentation complète : **[scopi.fr/logiciels/assistant-certificat-rds](https://scopi.fr/logiciels/assistant-certificat-rds)**
 
 ## Télécharger
 
